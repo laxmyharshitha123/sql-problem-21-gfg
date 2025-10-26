@@ -1,0 +1,5 @@
+# 11. Count Sales Per Day from the Sales table
+select sale_date count(*)AS sales_count
+from sales
+group by sales_date
+order bysales_date;
